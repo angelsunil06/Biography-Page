@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef3f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 65%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+img {
+    width: 200px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+figcaption {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #1a237e;
+}
+
+h2 {
+    color: #333;
+    margin-top: 20px;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.5;
+}
+
+ul {
+    text-align: left;
+    display: inline-block;
+}
+
+.quote {
+    font-style: italic;
+    color: #555;
+}
